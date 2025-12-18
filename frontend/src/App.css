@@ -1,0 +1,404 @@
+ .navpage {
+
+   align-items: baseline;
+   background-color: black;
+   font-style: bold;
+   justify-content: space-between;
+ }
+
+ .navbar-nav-child {
+   display: flex;
+ }
+
+
+
+ .nav_image {
+   width: 65px;
+   height: 67px;
+ }
+
+ .homepagee {
+   background-color: white;
+   text-align: center;
+   color: black;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: x-large;
+   font-weight: 100;
+   padding: 10px;
+ }
+
+ .section-1 {
+   background-color: rgba(241, 242, 244, 0.689);
+   margin-top: 2%;
+   margin-bottom: 2%;
+   padding-block: 20px;
+   text-align: justify;
+   font-style: normal;
+   font-size: small;
+ }
+
+ .homepageafterslider {
+   background-color: white;
+
+ }
+
+ .imgdiv {
+   padding-left: 5px;
+   padding-right: 5px;
+ }
+
+ .card-body {
+   text-align: center;
+   /* Center the text within the card-body */
+ }
+
+ .img {
+   margin: 10px;
+   /* Add space between img tags */
+ }
+
+ .Mobilepage {
+   background-color: white;
+   text-align: center;
+   color: black;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: x-large;
+   font-weight: 100;
+   padding: 10px;
+ }
+
+ .categai {
+   display: flex;
+   justify-content: left;
+ }
+
+ .section-3 {
+   background-color: white;
+ }
+
+ .last_slider1 {
+   display: flex;
+   overflow-x: auto;
+   scroll-behavior: smooth;
+   background-color: whitesmoke;
+ }
+
+ .last_slider1::-webkit-scrollbar {
+   display: block;
+ }
+
+ .section-4 {
+   background-color: whitesmoke
+ }
+
+ /* Admin componemt  */
+ .login-page {
+   background-color: white;
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ * {
+   font-family: 'Open Sans', sans-serif;
+ }
+
+ .login-parent {
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .login-cont {
+   background-color: #fff;
+   border: 1px solid #fff;
+   border-radius: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 90%;
+   max-width: 1000px;
+   flex-wrap: wrap;
+ }
+
+ .login-child {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .login-child2 {
+
+   min-width: 35vw;
+   height: 490px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .login-child {
+   background-image: url("https://zerogravitytechnologies.com/assets/images/ecommerce%20animate.gif");
+
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+
+ }
+
+ .transp {
+   color: whitesmoke;
+   border-radius: 20px;
+   min-width: 30vw;
+   height: 30vw;
+   /* box-shadow: 0 0 10px rgb(0, 0, 0);
+      display: grid; */
+ }
+
+ .txt-cont {
+   display: flex;
+   align-items: flex-end;
+   max-width: 200px;
+   word-wrap: break-word;
+ }
+
+ .txt-cont2 {
+   display: flex;
+   align-items: flex-end;
+   max-height: 60px;
+   max-width: 450px;
+   word-wrap: break-word;
+ }
+
+ @media screen and (max-width:868px) {
+   .login-child {
+     display: none;
+   }
+ }
+
+ @media screen and (max-width:468px) {
+   /* .login-child2{
+      min-width: 300px;
+  } */
+ }
+
+ .login-label {
+   color: black;
+   font-weight: bold;
+   font-size: 17px;
+   margin-bottom: 7px;
+ }
+
+ .form-parentL {
+   margin-top: 70px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .form-childLL {
+   min-width: 35vw;
+   margin: 10% 0;
+   background-color: rgba(249, 247, 249, 0.312);
+ }
+
+ #check1 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ #check2 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ .login-box {
+   padding-top: 5%;
+   padding-left: 3%;
+   display: grid;
+   margin: 0 7%;
+ }
+
+ #login-btn {
+   padding: 10px 100px;
+ }
+
+ /*signup page*/
+ .signup-page {
+   background-color: whitesmoke;
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ * {
+   font-family: 'Open Sans', sans-serif;
+ }
+
+ .signup-parent {
+   width: 100%;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+ }
+
+ .signup-cont {
+   background-color: #fff;
+   border: 1px solid #fff;
+   border-radius: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 90%;
+   max-width: 1000px;
+   flex-wrap: wrap;
+ }
+
+ .signup-child {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .signup-child2 {
+
+   min-width: 35vw;
+   height: 490px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .signup-child {
+   background-image: url(" https://media3.giphy.com/media/J8Zoo10e8y7Pfj0F1S/giphy.gif");
+
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+
+ }
+
+ .signup-transp {
+   margin-top: 5%;
+   color: white;
+   border-radius: 20px;
+   min-width: 30vw;
+   height: 50vw;
+   /* box-shadow: 0 0 10px rgb(0, 0, 0);
+     display: grid; */
+ }
+
+ .txt-cont11 {
+   display: flex;
+   align-items: flex-end;
+   max-width: 200px;
+   word-wrap: break-word;
+ }
+
+ .txt-cont2 {
+   display: flex;
+   align-items: flex-end;
+   max-height: 60px;
+   max-width: 450px;
+   word-wrap: break-word;
+ }
+
+ @media screen and (max-width:868px) {
+   .login-child {
+     display: none;
+   }
+ }
+
+ @media screen and (max-width:468px) {
+   /* .login-child2{
+     min-width: 300px;
+ } */
+ }
+
+ .signup-label {
+   color: black;
+   font-weight: bold;
+   font-size: 17px;
+   margin-bottom: 7px;
+ }
+
+ .form-parentL {
+   margin-top: 70px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .form-childLL {
+   height: 100vh;
+   min-width: 35vw;
+   margin: 10% 0;
+   background-color: rgba(249, 247, 249, 0.312);
+ }
+
+ #check11 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ #check22 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ #check33 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ #check44 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ #check66 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ #check55 {
+   background-color: aliceblue;
+   border: none;
+   outline: none;
+   border-radius: 10px;
+   padding: 10px;
+ }
+
+ .signup-box {
+   padding-top: 5%;
+   padding-left: 3%;
+   display: grid;
+   margin: 0 7%;
+ }
+
+ #signup-btn {
+   padding: 10px 100px;
+ }
